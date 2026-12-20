@@ -1,6 +1,6 @@
 # k-ml-scaler
 
-K1683 · 数值标准化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1683 · 数值标准化 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 仅在训练前缀拟合均值与标准差的 Z-score 数值标准化器，确保验证集不参与统计估计。
 
@@ -11,7 +11,7 @@ K1683 · 数值标准化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ml_scaler;`：
 
 ```sh
-k add kense-labs/k-ml-scaler --version "^0.1.0"
+k add kense-labs/k-ml-scaler --version "^0.1.1"
 k lock
 k audit
 ```
