@@ -2,7 +2,7 @@ namespace ml_scaler;
 
 import std;
 import math;
-import .internal.core;
+import .internal.ml_scaler_core;
 
 struct ScaleResult {
     ok:      bool    = false,
@@ -28,7 +28,7 @@ fn fit_scale(xs: const f64[:], train_n: i64) -> ScaleResult {
     }
     var mean = 0.0;
     var sd = 0.0;
-    core::train_mean_std(xs, train_n, mean, sd);
+    ml_scaler_core::train_mean_std(xs, train_n, mean, sd);
     if sd <= 1.0e-12 {
         return ScaleResult { ok: false, rc: 2, mean: mean, .. };
     }

@@ -1,4 +1,4 @@
-namespace core;
+namespace ml_scaler_core;
 
 import std;
 import math;
