@@ -1,0 +1,8 @@
+{
+  "scope": "仅在训练前缀拟合均值与标准差的 Z-score 数值标准化器，确保验证集不参与统计估计。",
+  "domain": "训练样本数、常数训练集与验证值组合共 24 组状态。",
+  "mutant": [
+    "    if train_n < 2 || train_n > n {",
+    "    if train_n < 2 || train_n >= n {"
+  ]
+}
