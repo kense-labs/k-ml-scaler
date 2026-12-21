@@ -12,13 +12,13 @@ struct ScaleResult {
     scaled:  f64[32] = [0.0; 32],
 }
 
-fn scaler_diagnostic(rc: i64) -> const u8[:] {
+inline fn scaler_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid sample size or train_n"; }
     return "zero standard deviation on training split";
 }
 
-fn fit_scale(xs: const f64[:], train_n: i64) -> ScaleResult {
+inline fn fit_scale(xs: const f64[:], train_n: i64) -> ScaleResult {
     let n = xs.len;
     if n < 2 || n > 32 {
         return ScaleResult { ok: false, rc: 1, .. };
